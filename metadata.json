@@ -1,0 +1,6 @@
+{
+  "name": "Hollowmere — A Night of Lanterns",
+  "description": "An illustrated Halloween descent through five moonlit subterranean scenes, bridged by drawn rock strata and live ghost-light waterfalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
